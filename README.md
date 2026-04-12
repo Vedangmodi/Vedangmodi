@@ -15,6 +15,8 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
+![Profile Views](https://komarev.com/ghpvc/?username=Vedangmodi&color=blue)
+
 ## 💻 Tech Stack:
 <!-- Core Programming -->
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -44,4 +46,25 @@ Here are some ideas to get you started:
 [![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/modivedang)
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/VedangModi)
 
+## 📊 GitHub Stats
 
+<table>
+      <thead>
+            <tr>
+                  <th>
+                        <p align="center">
+                              <img src="https://github-readme-stats.vercel.app/api?username=Vedangmodi&show_icons=true&theme=radical">
+                        </p>
+                  </th>
+                  <th>
+                        <p align="center">
+                              <img src="https://streak-stats.demolab.com/?user=Vedangmodi&theme=radical">
+                        </p>
+                  </th>
+            </tr>
+      </thead>
+</table>
+
+<p align="center">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vedangmodi&langs_count=10&layout=compact">
+</p>
